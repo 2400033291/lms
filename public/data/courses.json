@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "React Basics",
+    "shortDesc": "Learn the fundamentals of React.",
+    "thumbnail": "/images/react.png"
+  },
+  {
+    "id": 2,
+    "title": "Operating Systems",
+    "shortDesc": "Learn OS concepts in an easy way.",
+    "thumbnail": "/images/os.png"
+  }
+]
